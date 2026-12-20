@@ -4,14 +4,13 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kashish-navale"><img src="https://www.gitskins.com/api/section/hero?username=kashish-navale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F300904142%3Fv%3D4" alt="kashish-navale hero visual" /></a>
 </p>
 
-**Kashish Navale** · Frontend or full-stack engineer
-
+**Kashish Navale** · Full-stack Developer 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = remote
-PUBLIC_REPOS = 2
-COMMUNITY   = 0 followers</code></pre>
+<pre><code>ROLE: Frontend or full-stack engineer
+LOCATION : India
+PUBLIC_REPOS : 2
+</code></pre>
 
 CS Student | Aspiring Software Developer | Full-Stack Development Enthusiast | Building practical solutions through code.
 
@@ -50,4 +49,4 @@ CS Student | Aspiring Software Developer | Full-Stack Development Enthusiast | B
 
 <a href="https://github.com/kashish-navale">GitHub</a>
 
-<p align="center"><sub>Kashish Navale · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kashish-navale">GitSkins</a></sub></p>
+<p align="center"><sub>Kashish Navale </sub></p>
