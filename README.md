@@ -1,4 +1,3 @@
-## Delivery pipeline
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kashish-navale"><img src="https://www.gitskins.com/api/section/hero?username=kashish-navale&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F300904142%3Fv%3D4" alt="kashish-navale hero visual" /></a>
